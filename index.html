@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="description" content="BUTTERFLY — An independent international cultural, literary, artistic and journalistic publication. No Borders. No Limits.">
+<meta name="description" content="BUTTERFLY — an independent international journal of news, investigations, culture, art and literature.">
 
 <meta name="theme-color" content="#641b2c">
 
@@ -14,15 +14,14 @@
 
 :root {
     --paper: #f4ead9;
-    --ivory: #fff7e9;
+    --ivory: #fff8ec;
     --ink: #211511;
     --wine: #641b2c;
     --wine-dark: #3c101b;
-    --gold: #aa8957;
     --muted: #806b5d;
     --line: #bda995;
+    --gold: #aa8957;
     --dark: #1c1110;
-    --soft: #e9dcc8;
 }
 
 * {
@@ -31,7 +30,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 30px;
+    scroll-padding-top: 20px;
 }
 
 body {
@@ -40,7 +39,6 @@ body {
     color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
     line-height: 1.5;
-    overflow-x: hidden;
 }
 
 a {
@@ -67,10 +65,9 @@ button {
 /* TOP EDITORIAL LINE */
 
 .topline {
-    padding: 13px 15px 10px;
+    padding: 13px 0 10px;
     border-bottom: 1px solid var(--line);
-    font-family: Arial, sans-serif;
-    font-size: 11px;
+    font: 11px Arial, sans-serif;
     letter-spacing: 3px;
     text-align: center;
     text-transform: uppercase;
@@ -81,25 +78,23 @@ button {
 
 .masthead {
     text-align: center;
-    padding: 15px 0 10px;
+    padding: 15px 0 8px;
     border-bottom: 3px double var(--ink);
     position: relative;
 }
 
 .brand {
-    font-size: clamp(55px, 11vw, 128px);
+    font-size: clamp(54px, 11vw, 128px);
     line-height: .9;
     letter-spacing: -5px;
     color: var(--wine);
     font-weight: bold;
-    white-space: nowrap;
 }
 
 .tagline {
     font-style: italic;
     font-size: 19px;
     margin: 12px 0 5px;
-    color: var(--ink);
 }
 
 /* EDITION INFORMATION */
@@ -108,21 +103,20 @@ button {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
     font-size: 12px;
     padding: 12px 0;
     color: var(--muted);
+    gap: 12px;
 }
 
 .lang {
     border: 1px solid var(--wine);
     background: transparent;
     color: var(--wine);
-    padding: 8px 15px;
+    padding: 8px 13px;
     cursor: pointer;
-    font-size: 12px;
     font-weight: bold;
-    transition: .3s ease;
+    transition: .25s;
 }
 
 .lang:hover {
@@ -135,27 +129,25 @@ button {
 nav {
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 22px;
     flex-wrap: wrap;
-    padding: 15px 0;
+    padding: 14px 0;
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
-    font-family: Arial, sans-serif;
-    font-size: 12px;
+    font: 12px Arial, sans-serif;
     letter-spacing: 1.4px;
     text-transform: uppercase;
 }
 
 nav a {
-    transition: color .25s ease;
+    transition: color .2s;
 }
 
 nav a:hover {
     color: var(--wine);
 }
 
-/* LEAD EDITORIAL SECTION */
+/* MAIN EDITORIAL */
 
 .lead {
     display: grid;
@@ -163,17 +155,11 @@ nav a:hover {
     gap: 26px;
     padding: 28px 0;
     border-bottom: 1px solid var(--line);
-    align-items: start;
-}
-
-.lead-main {
-    min-width: 0;
 }
 
 .cover {
     width: 100%;
     height: auto;
-    max-height: 850px;
     object-fit: contain;
     object-position: center;
     border: 1px solid var(--line);
@@ -181,9 +167,7 @@ nav a:hover {
 }
 
 .kicker {
-    font-family: Arial, sans-serif;
-    font-size: 11px;
-    font-weight: bold;
+    font: bold 11px Arial, sans-serif;
     letter-spacing: 2px;
     color: var(--wine);
     text-transform: uppercase;
@@ -193,7 +177,6 @@ nav a:hover {
     font-size: clamp(38px, 5vw, 68px);
     line-height: .98;
     margin: 12px 0;
-    color: var(--wine-dark);
 }
 
 .deck {
@@ -201,7 +184,6 @@ nav a:hover {
     font-style: italic;
     color: var(--muted);
     line-height: 1.4;
-    margin-bottom: 22px;
 }
 
 .side {
@@ -210,15 +192,15 @@ nav a:hover {
     justify-content: space-between;
 }
 
-.story {
-    padding: 18px 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.story h2 {
+.side h2 {
     font-size: 30px;
     line-height: 1.05;
     margin: 9px 0;
+}
+
+.story {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
 }
 
 .story p {
@@ -227,19 +209,6 @@ nav a:hover {
     line-height: 1.45;
     margin: 8px 0;
 }
-
-.read {
-    display: inline-block;
-    margin-top: 8px;
-    font-family: Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--wine);
-    font-weight: bold;
-}
-
-/* GENERAL SECTIONS */
 
 .section {
     padding: 30px 0;
@@ -253,7 +222,7 @@ nav a:hover {
     gap: 15px;
     border-bottom: 2px solid var(--ink);
     padding-bottom: 9px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .section-head h2 {
@@ -271,11 +240,10 @@ nav a:hover {
 .card {
     border-right: 1px solid var(--line);
     padding-right: 18px;
-    min-width: 0;
 }
 
 .card:last-child {
-    border-right: 0;
+    border: 0;
 }
 
 .card h3 {
@@ -290,18 +258,18 @@ nav a:hover {
     margin: 8px 0;
 }
 
-.card a {
-    transition: color .25s ease;
-}
-
-.card a:hover {
+.read {
+    font: bold 11px Arial, sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
     color: var(--wine);
 }
 
-/* FEATURED ARTICLE CARDS */
+/* END PART 1 */
+    /* FEATURED ARTICLES */
 
 .featured-section {
-    padding: 38px 0;
+    padding: 35px 0;
     border-bottom: 1px solid var(--line);
 }
 
@@ -312,37 +280,37 @@ nav a:hover {
 }
 
 .featured-card {
-    position: relative;
     background: var(--ivory);
     border: 1px solid var(--line);
     padding: 30px;
-    min-height: 245px;
+    min-height: 260px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform .3s ease, box-shadow .3s ease;
-}
-
-.featured-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 24px rgba(60, 16, 27, .12);
+    position: relative;
+    transition: .3s;
 }
 
 .featured-card::before {
     content: "";
     position: absolute;
     top: 0;
+    bottom: 0;
     left: 0;
     width: 5px;
-    height: 100%;
     background: var(--wine);
 }
 
+.featured-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(60,16,27,.12);
+}
+
 .featured-card h3 {
-    font-size: clamp(25px, 3vw, 37px);
+    font-size: clamp(26px, 3vw, 38px);
     line-height: 1.1;
-    color: var(--wine-dark);
     margin: 12px 0;
+    color: var(--wine-dark);
 }
 
 .featured-card p {
@@ -352,18 +320,14 @@ nav a:hover {
     line-height: 1.6;
 }
 
-.featured-card .read {
-    margin-top: 20px;
-}
-
-.featured-card:hover .read {
+.featured-card a:hover {
     color: var(--gold);
 }
 
-/* ABOUT SECTION */
+/* ABOUT */
 
 .about {
-    background: var(--soft);
+    background: #e9dcc8;
     padding: 32px;
     margin: 32px 0;
     display: grid;
@@ -379,7 +343,6 @@ nav a:hover {
 
 .about p {
     line-height: 1.7;
-    color: var(--ink);
 }
 
 /* FOOTER */
@@ -397,36 +360,44 @@ footer {
     align-items: center;
     gap: 20px;
     flex-wrap: wrap;
-    font-family: Arial, sans-serif;
-    font-size: 11px;
+    font: 11px Arial, sans-serif;
     letter-spacing: 1.4px;
     text-transform: uppercase;
 }
 
-/* ARABIC RTL */
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+/* ARABIC RIGHT-TO-LEFT */
 
 html[dir="rtl"] body {
     text-align: right;
 }
 
-html[dir="rtl"] .topline {
-    letter-spacing: 0;
-}
-
 html[dir="rtl"] nav {
     letter-spacing: 0;
-    font-family: Arial, sans-serif;
 }
 
 html[dir="rtl"] .meta {
     flex-direction: row-reverse;
 }
 
+html[dir="rtl"] .lead {
+    direction: rtl;
+}
+
 html[dir="rtl"] .section-head {
     flex-direction: row-reverse;
 }
 
-html[dir="rtl"] .grid {
+html[dir="rtl"] .grid,
+html[dir="rtl"] .featured-grid,
+html[dir="rtl"] .about {
     direction: rtl;
 }
 
@@ -441,8 +412,8 @@ html[dir="rtl"] .card:last-child {
     border-left: 0;
 }
 
-html[dir="rtl"] .featured-grid {
-    direction: rtl;
+html[dir="rtl"] .featured-card {
+    text-align: right;
 }
 
 html[dir="rtl"] .featured-card::before {
@@ -450,41 +421,17 @@ html[dir="rtl"] .featured-card::before {
     right: 0;
 }
 
-html[dir="rtl"] .about {
-    direction: rtl;
-}
-
 html[dir="rtl"] .foot {
     flex-direction: row-reverse;
-}
-
-html[dir="rtl"] .lead {
-    direction: rtl;
-}
-
-html[dir="rtl"] .side {
-    text-align: right;
-}
-
-html[dir="rtl"] .featured-card {
-    text-align: right;
 }
 
 /* TABLETS */
 
 @media (max-width: 900px) {
 
-    .wrap {
-        padding: 0 20px;
-    }
-
     .lead {
         grid-template-columns: 1fr 1fr;
         gap: 18px;
-    }
-
-    .story h2 {
-        font-size: 25px;
     }
 
     .grid {
@@ -495,13 +442,10 @@ html[dir="rtl"] .featured-card {
         border-right: 0;
     }
 
-    .brand {
-        font-size: clamp(50px, 10vw, 90px);
-    }
-
 }
 
-/* MOBILE PHONES */
+/* END PART 2 */
+    /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 600px) {
 
@@ -532,12 +476,10 @@ html[dir="rtl"] .featured-card {
         gap: 12px;
         font-size: 10px;
         letter-spacing: .7px;
-        padding: 13px 5px;
     }
 
     .lead {
         grid-template-columns: 1fr;
-        padding: 22px 0;
     }
 
     .lead h1 {
@@ -548,18 +490,7 @@ html[dir="rtl"] .featured-card {
         font-size: 17px;
     }
 
-    .cover {
-        width: 100%;
-        height: auto;
-        max-height: none;
-        object-fit: contain;
-    }
-
-    .side {
-        margin-top: 10px;
-    }
-
-    .story h2 {
+    .side h2 {
         font-size: 27px;
     }
 
@@ -574,7 +505,6 @@ html[dir="rtl"] .featured-card {
 
     .grid {
         grid-template-columns: 1fr;
-        gap: 15px;
     }
 
     .card,
@@ -595,26 +525,16 @@ html[dir="rtl"] .featured-card {
 
     .featured-card {
         padding: 25px 22px;
-        min-height: 220px;
-    }
-
-    .featured-card h3 {
-        font-size: 29px;
+        min-height: 230px;
     }
 
     .about {
         grid-template-columns: 1fr;
         padding: 24px;
-        gap: 25px;
-    }
-
-    .about h2 {
-        font-size: 29px;
     }
 
     .foot {
         flex-direction: column;
-        align-items: center;
         text-align: center;
         gap: 13px;
     }
@@ -636,17 +556,11 @@ html[dir="rtl"] .featured-card {
 
 }
 
-/* SMALL MOBILE SCREENS */
-
 @media (max-width: 360px) {
 
     .brand {
         font-size: 40px;
         letter-spacing: -2px;
-    }
-
-    .topline {
-        font-size: 8px;
     }
 
     .lead h1 {
@@ -660,16 +574,7 @@ html[dir="rtl"] .featured-card {
 
 }
 
-/* ACCESSIBILITY */
-
-a:focus-visible,
-button:focus-visible {
-    outline: 2px solid var(--gold);
-    outline-offset: 4px;
-}
-
 @media (prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
@@ -677,10 +582,8 @@ button:focus-visible {
     *,
     *::before,
     *::after {
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
+        transition: none !important;
     }
-
 }
 
 </style>
@@ -689,8 +592,8 @@ button:focus-visible {
 <body>
 
 <div class="topline"
-     data-en="INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC"
-     data-ar="مستقلة • دولية • ثقافية • أدبية • فنية">
+data-en="INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC"
+data-ar="مستقلة • دولية • ثقافية • أدبية • فنية">
 
 INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC
 
@@ -700,58 +603,54 @@ INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC
 
 <header class="masthead">
 
-    <div class="brand">
-        BUTTERFLY
-    </div>
+<div class="brand">BUTTERFLY</div>
 
-    <div class="tagline"
-         data-en="No Borders. No Limits."
-         data-ar="بلا حدود. بلا قيود.">
+<div class="tagline"
+data-en="NO BORDERS. NO LIMITS."
+data-ar="بلا حدود. بلا قيود.">
 
-        No Borders. No Limits.
+NO BORDERS. NO LIMITS.
 
-    </div>
+</div>
 
 </header>
 
 <div class="meta">
 
-    <span
-        data-en="VOL. I | ISSUE 01 | NOVEMBER 2026"
-        data-ar="المجلد الأول | العدد 01 | نوفمبر 2026">
+<span
+data-en="VOL. I | ISSUE 01 | NOVEMBER 2026"
+data-ar="المجلد الأول | العدد 01 | نوفمبر 2026">
 
-        VOL. I | ISSUE 01 | NOVEMBER 2026
+VOL. I | ISSUE 01 | NOVEMBER 2026
 
-    </span>
+</span>
 
-    <button
-        class="lang"
-        id="langBtn"
-        type="button"
-        aria-label="Switch website language"
-        onclick="toggleLang()">
+<button class="lang"
+id="langBtn"
+type="button"
+onclick="toggleLang()">
 
-        العربية
+العربية
 
-    </button>
+</button>
 
 </div>
 
 <nav aria-label="Main navigation">
 
-    <a href="#world" data-en="World" data-ar="العالم">World</a>
+<a href="#world" data-en="World" data-ar="العالم">World</a>
 
-    <a href="#investigations" data-en="Investigations" data-ar="تحقيقات">Investigations</a>
+<a href="#investigations" data-en="Investigations" data-ar="تحقيقات">Investigations</a>
 
-    <a href="#culture" data-en="Culture" data-ar="ثقافة">Culture</a>
+<a href="#culture" data-en="Culture" data-ar="ثقافة">Culture</a>
 
-    <a href="#arts" data-en="Art & Cinema" data-ar="فن وسينما">Art & Cinema</a>
+<a href="#arts" data-en="Art & Cinema" data-ar="فن وسينما">Art & Cinema</a>
 
-    <a href="#literature" data-en="Literature" data-ar="أدب">Literature</a>
+<a href="#literature" data-en="Literature" data-ar="أدب">Literature</a>
 
-    <a href="#documentaries" data-en="Documentaries" data-ar="وثائقيات">Documentaries</a>
+<a href="#documentaries" data-en="Documentaries" data-ar="وثائقيات">Documentaries</a>
 
-    <a href="#opinion" data-en="Opinion" data-ar="رأي">Opinion</a>
+<a href="#opinion" data-en="Opinion" data-ar="رأي">Opinion</a>
 
 </nav>
 
@@ -759,488 +658,432 @@ INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC
 
 <section class="lead">
 
-    <div class="lead-main">
+<div>
 
-        <div class="kicker"
-             data-en="THE FIRST EDITION • CULTURE & HUMANITY"
-             data-ar="العدد الأول • الثقافة والإنسان">
+<div class="kicker"
+data-en="THE FIRST EDITION • CULTURE & HUMANITY"
+data-ar="العدد الأول • الثقافة والإنسان">
 
-            THE FIRST EDITION • CULTURE & HUMANITY
+THE FIRST EDITION • CULTURE & HUMANITY
 
-        </div>
+</div>
 
-        <h1
-            data-en="The Beauty<br>of Resistance"
-            data-ar="جمال<br>المقاومة">
+<h1
+data-en="The Beauty<br>of Resistance"
+data-ar="جمال<br>المقاومة">
 
-            The Beauty<br>of Resistance
+The Beauty<br>of Resistance
 
-        </h1>
+</h1>
 
-        <p class="deck"
-           data-en="Creating, dreaming, questioning — in a world that never stops."
-           data-ar="نبدع، نحلم، ونتساءل... في عالم لا يتوقف عن الحركة.">
+<p class="deck"
+data-en="Creating, dreaming, questioning — in a world that never stops."
+data-ar="نبدع، نحلم، ونتساءل... في عالم لا يتوقف عن الحركة.">
 
-            Creating, dreaming, questioning — in a world that never stops.
+Creating, dreaming, questioning — in a world that never stops.
 
-        </p>
+</p>
 
-        <img
-            class="cover"
-            src="butterfly-cover.png"
-            onerror="this.onerror=null;this.src='29659.png';"
-            alt="BUTTERFLY original inaugural newspaper cover">
+<!-- ORIGINAL COVER IMAGE -->
 
-    </div>
+<img
+class="cover"
+src="butterfly-cover.png"
+alt="BUTTERFLY inaugural editorial cover artwork">
 
-    <aside class="side">
+</div>
 
-        <div class="story" id="world">
+<aside class="side">
 
-            <div class="kicker"
-                 data-en="WORLD"
-                 data-ar="العالم">
+<div class="story" id="world">
 
-                WORLD
+<div class="kicker">WORLD</div>
 
-            </div>
+<h2
+data-en="A Fractured World, A Stronger Voice"
+data-ar="عالم متصدّع، وصوت أكثر قوة">
 
-            <h2
-                data-en="A Fractured World, A Stronger Voice"
-                data-ar="عالم متصدّع، وصوت أكثر قوة">
+A Fractured World, A Stronger Voice
 
-                A Fractured World, A Stronger Voice
+</h2>
 
-            </h2>
+<p
+data-en="On resistance, hope and humanity."
+data-ar="عن المقاومة والأمل والإنسانية.">
 
-            <p
-                data-en="On resistance, hope and humanity."
-                data-ar="عن المقاومة والأمل والإنسانية.">
+On resistance, hope and humanity.
 
-                On resistance, hope and humanity.
+</p>
 
-            </p>
+<span class="read"
+data-en="READ THE STORY →"
+data-ar="اقرأ القصة ←">
 
-            <span class="read"
-                  data-en="READ THE STORY →"
-                  data-ar="اقرأ القصة ←">
+READ THE STORY →
 
-                READ THE STORY →
+</span>
 
-            </span>
+</div>
 
-        </div>
+<div class="story" id="investigations">
 
-        <div class="story" id="investigations">
+<div class="kicker">INVESTIGATIONS</div>
 
-            <div class="kicker"
-                 data-en="INVESTIGATIONS"
-                 data-ar="تحقيقات">
+<h2
+data-en="The Truth We Deserve"
+data-ar="الحقيقة التي نستحقها">
 
-                INVESTIGATIONS
+The Truth We Deserve
 
-            </div>
+</h2>
 
-            <h2
-                data-en="The Truth We Deserve"
-                data-ar="الحقيقة التي نستحقها">
+<p
+data-en="Deep dives. Real stories. Questions that matter."
+data-ar="تحقيقات معمّقة. قصص حقيقية. وأسئلة تستحق الطرح.">
 
-                The Truth We Deserve
+Deep dives. Real stories. Questions that matter.
 
-            </h2>
+</p>
 
-            <p
-                data-en="Deep dives. Real stories. Questions that matter."
-                data-ar="تحقيقات معمّقة. قصص حقيقية. وأسئلة تستحق الطرح.">
+</div>
 
-                Deep dives. Real stories. Questions that matter.
+<div class="story" id="documentaries">
 
-            </p>
+<div class="kicker">DOCUMENTARIES</div>
 
-        </div>
+<h2
+data-en="Stories Beyond the Frame"
+data-ar="حكايات تتجاوز الصورة">
 
-        <div class="story" id="documentaries">
+Stories Beyond the Frame
 
-            <div class="kicker"
-                 data-en="DOCUMENTARIES"
-                 data-ar="وثائقيات">
+</h2>
 
-                DOCUMENTARIES
+<p
+data-en="Documentary voices from around the world."
+data-ar="أصوات وثائقية من مختلف أنحاء العالم.">
 
-            </div>
+Documentary voices from around the world.
 
-            <h2
-                data-en="Stories Beyond the Frame"
-                data-ar="حكايات تتجاوز الصورة">
+</p>
 
-                Stories Beyond the Frame
+</div>
 
-            </h2>
+<div class="story">
 
-            <p
-                data-en="Documentary voices from around the world."
-                data-ar="أصوات وثائقية من مختلف أنحاء العالم.">
+<div class="kicker">INTERVIEWS</div>
 
-                Documentary voices from around the world.
+<h2
+data-en="Dream Bigger"
+data-ar="احلم أبعد">
 
-            </p>
+Dream Bigger
 
-        </div>
+</h2>
 
-        <div class="story">
+<p
+data-en="Conversations about art, freedom and life."
+data-ar="حوارات عن الفن والحرية والحياة.">
 
-            <div class="kicker"
-                 data-en="INTERVIEWS"
-                 data-ar="حوارات">
+Conversations about art, freedom and life.
 
-                INTERVIEWS
+</p>
 
-            </div>
+</div>
 
-            <h2
-                data-en="Dream Bigger"
-                data-ar="احلم أبعد">
-
-                Dream Bigger
-
-            </h2>
-
-            <p
-                data-en="Conversations about art, freedom and life."
-                data-ar="حوارات عن الفن والحرية والحياة.">
-
-                Conversations about art, freedom and life.
-
-            </p>
-
-        </div>
-
-    </aside>
+</aside>
 
 </section>
+
+<!-- END PART 3 -->
+<!-- CULTURE AND LITERATURE -->
 
 <section class="section" id="culture">
 
-    <div class="section-head">
+<div class="section-head">
 
-        <h2
-            data-en="The World, Reconsidered"
-            data-ar="العالم من زوايا أخرى">
+<h2
+data-en="The World, Reconsidered"
+data-ar="العالم من زوايا أخرى">
 
-            The World, Reconsidered
+The World, Reconsidered
 
-        </h2>
+</h2>
 
-        <span class="kicker"
-              data-en="LATEST STORIES"
-              data-ar="أحدث القصص">
+<span class="kicker"
+data-en="LATEST STORIES"
+data-ar="أحدث القصص">
 
-            LATEST STORIES
+LATEST STORIES
 
-        </span>
+</span>
 
-    </div>
+</div>
 
-    <div class="grid">
+<div class="grid">
 
-        <article class="card">
+<article class="card">
 
-            <div class="kicker"
-                 data-en="CULTURE"
-                 data-ar="ثقافة">
+<div class="kicker">CULTURE</div>
 
-                CULTURE
+<h3
+data-en="Art Beyond Borders"
+data-ar="فن يتجاوز الحدود">
 
-            </div>
+Art Beyond Borders
 
-            <h3
-                data-en="Art Beyond Borders"
-                data-ar="فن يتجاوز الحدود">
+</h3>
 
-                Art Beyond Borders
+<p
+data-en="How creativity builds bridges between people, places and generations."
+data-ar="كيف يبني الإبداع جسوراً بين الناس والأماكن والأجيال.">
 
-            </h3>
+How creativity builds bridges between people, places and generations.
 
-            <p
-                data-en="How creativity builds bridges between people, places and generations."
-                data-ar="كيف يبني الإبداع جسوراً بين الناس والأماكن والأجيال.">
+</p>
 
-                How creativity builds bridges between people, places and generations.
+<span class="read">FEATURE • 6 MIN READ</span>
 
-            </p>
+</article>
 
-            <span class="read"
-                  data-en="FEATURE • 6 MIN READ"
-                  data-ar="مقال • 6 دقائق">
+<article class="card" id="literature">
 
-                FEATURE • 6 MIN READ
+<div class="kicker">LITERATURE</div>
 
-            </span>
+<h3
+data-en="Stories That Stay"
+data-ar="حكايات لا ترحل">
 
-        </article>
+Stories That Stay
 
-        <article class="card" id="literature">
+</h3>
 
-            <div class="kicker"
-                 data-en="LITERATURE"
-                 data-ar="أدب">
+<p
+data-en="The power of words to preserve memory and change the way we see."
+data-ar="قوة الكلمات في حفظ الذاكرة وتغيير نظرتنا إلى العالم.">
 
-                LITERATURE
+The power of words to preserve memory and change the way we see.
 
-            </div>
+</p>
 
-            <h3
-                data-en="Stories That Stay"
-                data-ar="حكايات لا ترحل">
+<span class="read">ESSAY • 8 MIN READ</span>
 
-                Stories That Stay
+</article>
 
-            </h3>
+<article class="card" id="arts">
 
-            <p
-                data-en="The power of words to preserve memory and change the way we see."
-                data-ar="قوة الكلمات في حفظ الذاكرة وتغيير نظرتنا إلى العالم.">
+<div class="kicker">ART & CINEMA</div>
 
-                The power of words to preserve memory and change the way we see.
+<h3
+data-en="A Life in Frames"
+data-ar="حياة داخل إطار">
 
-            </p>
+A Life in Frames
 
-            <span class="read"
-                  data-en="ESSAY • 8 MIN READ"
-                  data-ar="مقال • 8 دقائق">
+</h3>
 
-                ESSAY • 8 MIN READ
+<p
+data-en="Cinema as a mirror: images, identity and the stories we tell."
+data-ar="السينما مرآة للصور والهوية والحكايات التي نرويها.">
 
-            </span>
+Cinema as a mirror: images, identity and the stories we tell.
 
-        </article>
+</p>
 
-        <article class="card" id="arts">
+<span class="read">CRITICISM • 5 MIN READ</span>
 
-            <div class="kicker"
-                 data-en="ART & CINEMA"
-                 data-ar="فن وسينما">
+</article>
 
-                ART & CINEMA
-
-            </div>
-
-            <h3
-                data-en="A Life in Frames"
-                data-ar="حياة داخل إطار">
-
-                A Life in Frames
-
-            </h3>
-
-            <p
-                data-en="Cinema as a mirror: images, identity and the stories we tell."
-                data-ar="السينما مرآة للصور والهوية والحكايات التي نرويها.">
-
-                Cinema as a mirror: images, identity and the stories we tell.
-
-            </p>
-
-            <span class="read"
-                  data-en="CRITICISM • 5 MIN READ"
-                  data-ar="نقد سينمائي • 5 دقائق">
-
-                CRITICISM • 5 MIN READ
-
-            </span>
-
-        </article>
-
-    </div>
-
-</section><!-- FEATURED ARTICLES -->
-
-<section class="featured-section" id="featured">
-
-    <div class="section-head">
-
-        <h2
-            data-en="Featured Articles"
-            data-ar="مقالات مختارة">
-
-            Featured Articles
-
-        </h2>
-
-        <span class="kicker"
-              data-en="EXPLORE OUR STORIES"
-              data-ar="اكتشف مقالاتنا">
-
-            EXPLORE OUR STORIES
-
-        </span>
-
-    </div>
-
-    <div class="featured-grid">
-
-        <!-- ARTICLE ONE -->
-
-        <article class="featured-card">
-
-            <div>
-
-                <div class="kicker"
-                     data-en="CULTURE • RESISTANCE"
-                     data-ar="ثقافة • مقاومة">
-
-                    CULTURE • RESISTANCE
-
-                </div>
-
-                <h3>
-
-                    <a href="beauty-of-resistance.html"
-                       data-en="The Beauty of Resistance"
-                       data-ar="جمال المقاومة">
-
-                        The Beauty of Resistance
-
-                    </a>
-
-                </h3>
-
-                <p
-                    data-en="Creating, dreaming, questioning... in a world that never stops."
-                    data-ar="نبدع، نحلم، ونتساءل... في عالم لا يتوقف عن الحركة.">
-
-                    Creating, dreaming, questioning... in a world that never stops.
-
-                </p>
-
-            </div>
-
-            <a
-                class="read"
-                href="beauty-of-resistance.html"
-                data-en="READ ARTICLE →"
-                data-ar="اقرأ المقال ←">
-
-                READ ARTICLE →
-
-            </a>
-
-        </article>
-
-
-        <!-- ARTICLE TWO -->
-
-        <article class="featured-card">
-
-            <div>
-
-                <div class="kicker"
-                     data-en="SOCIETY • TECHNOLOGY"
-                     data-ar="مجتمع • تكنولوجيا">
-
-                    SOCIETY • TECHNOLOGY
-
-                </div>
-
-                <h3>
-
-                    <a href="loneliness-of-the-connected-world.html"
-                       data-en="The Loneliness of the Connected World"
-                       data-ar="وحدة العالم المتصل">
-
-                        The Loneliness of the Connected World
-
-                    </a>
-
-                </h3>
-
-                <p
-                    data-en="An exploration of connection, isolation and the paradox of living together in a digital world."
-                    data-ar="استكشاف للتواصل والعزلة ومفارقة العيش معاً في عالم رقمي.">
-
-                    An exploration of connection, isolation and the paradox of living together in a digital world.
-
-                </p>
-
-            </div>
-
-            <a
-                class="read"
-                href="loneliness-of-the-connected-world.html"
-                data-en="READ ARTICLE →"
-                data-ar="اقرأ المقال ←">
-
-                READ ARTICLE →
-
-            </a>
-
-        </article>
-
-    </div>
+</div>
 
 </section>
 
 
-<!-- ABOUT BUTTERFLY -->
+<!-- FEATURED ARTICLES -->
+
+<section class="featured-section" id="featured">
+
+<div class="section-head">
+
+<h2
+data-en="Featured Articles"
+data-ar="مقالات مختارة">
+
+Featured Articles
+
+</h2>
+
+<span class="kicker"
+data-en="EXPLORE OUR STORIES"
+data-ar="اكتشف مقالاتنا">
+
+EXPLORE OUR STORIES
+
+</span>
+
+</div>
+
+<div class="featured-grid">
+
+<!-- ARTICLE ONE -->
+
+<article class="featured-card">
+
+<div>
+
+<div class="kicker"
+data-en="CULTURE • RESISTANCE"
+data-ar="ثقافة • مقاومة">
+
+CULTURE • RESISTANCE
+
+</div>
+
+<h3>
+
+<a href="beauty-of-resistance.html"
+data-en="The Beauty of Resistance"
+data-ar="جمال المقاومة">
+
+The Beauty of Resistance
+
+</a>
+
+</h3>
+
+<p
+data-en="Creating, dreaming, questioning — in a world that never stops."
+data-ar="نبدع، نحلم، ونتساءل... في عالم لا يتوقف عن الحركة.">
+
+Creating, dreaming, questioning — in a world that never stops.
+
+</p>
+
+</div>
+
+<a class="read"
+href="beauty-of-resistance.html"
+data-en="READ ARTICLE →"
+data-ar="اقرأ المقال ←">
+
+READ ARTICLE →
+
+</a>
+
+</article>
+
+
+<!-- ARTICLE TWO -->
+
+<article class="featured-card">
+
+<div>
+
+<div class="kicker"
+data-en="SOCIETY • TECHNOLOGY"
+data-ar="مجتمع • تكنولوجيا">
+
+SOCIETY • TECHNOLOGY
+
+</div>
+
+<h3>
+
+<a href="loneliness-of-the-connected-world.html"
+data-en="The Loneliness of the Connected World"
+data-ar="وحدة العالم المتصل">
+
+The Loneliness of the Connected World
+
+</a>
+
+</h3>
+
+<p
+data-en="An exploration of connection, isolation and the paradox of living together in a digital world."
+data-ar="استكشاف للتواصل والعزلة ومفارقة العيش معاً في عالم رقمي.">
+
+An exploration of connection, isolation and the paradox of living together in a digital world.
+
+</p>
+
+</div>
+
+<a class="read"
+href="loneliness-of-the-connected-world.html"
+data-en="READ ARTICLE →"
+data-ar="اقرأ المقال ←">
+
+READ ARTICLE →
+
+</a>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
 
 <section class="about" id="opinion">
 
-    <div>
+<div>
 
-        <div class="kicker"
-             data-en="OUR PURPOSE"
-             data-ar="رسالتنا">
+<div class="kicker"
+data-en="OUR PURPOSE"
+data-ar="رسالتنا">
 
-            OUR PURPOSE
+OUR PURPOSE
 
-        </div>
+</div>
 
-        <h2
-            data-en="A world without limits."
-            data-ar="عالم بلا حدود.">
+<h2
+data-en="A world without limits."
+data-ar="عالم بلا حدود.">
 
-            A world without limits.
+A world without limits.
 
-        </h2>
+</h2>
 
-        <p
-            data-en="BUTTERFLY is an independent international publication exploring the world through journalism, investigations, culture, art, literature and documentary storytelling."
-            data-ar="BUTTERFLY مجلة دولية مستقلة تستكشف العالم عبر الصحافة والتحقيقات والثقافة والفن والأدب والسرد الوثائقي.">
+<p
+data-en="BUTTERFLY is an independent international publication exploring the world through journalism, investigations, culture, art, literature and documentary storytelling."
+data-ar="BUTTERFLY مجلة دولية مستقلة تستكشف العالم عبر الصحافة والتحقيقات والثقافة والفن والأدب والسرد الوثائقي.">
 
-            BUTTERFLY is an independent international publication exploring the world through journalism, investigations, culture, art, literature and documentary storytelling.
+BUTTERFLY is an independent international publication exploring the world through journalism, investigations, culture, art, literature and documentary storytelling.
 
-        </p>
+</p>
 
-    </div>
+</div>
 
+<div>
 
-    <div>
+<div class="kicker"
+data-en="OUR PRINCIPLE"
+data-ar="مبدأنا">
 
-        <div class="kicker"
-             data-en="OUR PRINCIPLE"
-             data-ar="مبدأنا">
+OUR PRINCIPLE
 
-            OUR PRINCIPLE
+</div>
 
-        </div>
+<h2
+data-en="Many voices. One open world."
+data-ar="أصوات متعددة. وعالم مفتوح.">
 
-        <h2
-            data-en="Many voices. One open world."
-            data-ar="أصوات متعددة. وعالم مفتوح.">
+Many voices. One open world.
 
-            Many voices. One open world.
+</h2>
 
-        </h2>
+<p
+data-en="We welcome thoughtful perspectives, original reporting and creative work from across languages, borders and disciplines."
+data-ar="نرحّب بوجهات النظر العميقة والصحافة الأصلية والأعمال الإبداعية من مختلف اللغات والبلدان والاختصاصات.">
 
-        <p
-            data-en="We welcome thoughtful perspectives, original reporting and creative work from across languages, borders and disciplines."
-            data-ar="نرحّب بوجهات النظر العميقة والصحافة الأصلية والأعمال الإبداعية من مختلف اللغات والبلدان والاختصاصات.">
+We welcome thoughtful perspectives, original reporting and creative work from across languages, borders and disciplines.
 
-            We welcome thoughtful perspectives, original reporting and creative work from across languages, borders and disciplines.
+</p>
 
-        </p>
-
-    </div>
+</div>
 
 </section>
 
@@ -1253,34 +1096,32 @@ INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC
 
 <footer>
 
-    <div class="wrap foot">
+<div class="wrap foot">
 
-        <span>
-            BUTTERFLY © 2026
-        </span>
+<span>BUTTERFLY © 2026</span>
 
-        <span
-            data-en="NO BORDERS. NO LIMITS."
-            data-ar="بلا حدود. بلا قيود.">
+<span
+data-en="NO BORDERS. NO LIMITS."
+data-ar="بلا حدود. بلا قيود.">
 
-            NO BORDERS. NO LIMITS.
+NO BORDERS. NO LIMITS.
 
-        </span>
+</span>
 
-        <span
-            data-en="INDEPENDENT • INTERNATIONAL"
-            data-ar="مستقلة • دولية">
+<span
+data-en="INDEPENDENT • INTERNATIONAL"
+data-ar="مستقلة • دولية">
 
-            INDEPENDENT • INTERNATIONAL
+INDEPENDENT • INTERNATIONAL
 
-        </span>
+</span>
 
-    </div>
+</div>
 
 </footer>
 
 
-<!-- BILINGUAL LANGUAGE SWITCH -->
+<!-- LANGUAGE SWITCH -->
 
 <script>
 
@@ -1290,69 +1131,53 @@ INDEPENDENT • INTERNATIONAL • CULTURAL • LITERARY • ARTISTIC
 
     let currentLanguage = "en";
 
-    const languageButton = document.getElementById("langBtn");
+    const button = document.getElementById("langBtn");
 
     function updateLanguage(language) {
 
-        if (language !== "en" && language !== "ar") {
-            return;
-        }
-
         currentLanguage = language;
 
-        const isArabic = language === "ar";
+        const arabic = language === "ar";
 
         document.documentElement.lang = language;
 
-        document.documentElement.dir = isArabic ? "rtl" : "ltr";
+        document.documentElement.dir = arabic ? "rtl" : "ltr";
 
         document.querySelectorAll("[data-en][data-ar]").forEach(function (element) {
 
-            const translation = element.getAttribute("data-" + language);
-
-            if (translation !== null) {
-
-                element.innerHTML = translation;
-
-            }
+            element.innerHTML = element.getAttribute("data-" + language);
 
         });
 
-        languageButton.textContent = isArabic ? "English" : "العربية";
+        button.textContent = arabic ? "English" : "العربية";
 
-        languageButton.setAttribute(
+        button.setAttribute(
             "aria-label",
-            isArabic ? "Switch to English" : "التبديل إلى العربية"
+            arabic ? "Switch to English" : "التبديل إلى العربية"
         );
 
         try {
-
             localStorage.setItem("butterfly-language", language);
-
         } catch (error) {
-
-            // Website remains functional if storage is unavailable.
-
+            // Language switching works without local storage.
         }
 
     }
 
-
     window.toggleLang = function () {
 
-        updateLanguage(currentLanguage === "en" ? "ar" : "en");
+        updateLanguage(
+            currentLanguage === "en" ? "ar" : "en"
+        );
 
     };
-
 
     try {
 
         const savedLanguage = localStorage.getItem("butterfly-language");
 
         if (savedLanguage === "ar" || savedLanguage === "en") {
-
             updateLanguage(savedLanguage);
-
         }
 
     } catch (error) {
